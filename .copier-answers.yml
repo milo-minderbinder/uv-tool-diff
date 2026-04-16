@@ -1,0 +1,37 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v2.1.1
+_src_path: git@github.com:milo-minderbinder/copier-bash-getopts.git
+description: uv-config-diff is a CLI utility for diffing uv tool info from a backup.
+extra_functions: ''
+file_name: uv-config-diff.bash
+function_name: main
+include_common_functions: true
+include_header: true
+include_usage: true
+max_positional_args: -1
+min_positional_args: 1
+opts:
+-   additive: false
+    default: $(uv tool dir)
+    description: uv tool directory
+    dest: tool_dir
+    flag: t
+    metavar: <tool_dir>
+    required: false
+positional_args_help:
+- <backup_dir> path to backup of uv tool directory
+- '<package> (optional) specific package name(s) to compare (default: all)'
+positional_args_metavars: <backup_dir> [<package>...]
+project_name: uv-config-diff
+project_slug: uv-config-diff
+short_description: CLI utility for diffing uv tool info from a backup.
+switches:
+-   additive: true
+    default:
+    - v
+    description: increase verbosity
+    dest: verbosity
+    flag: v
+    value: v
+
+
